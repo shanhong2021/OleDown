@@ -1,0 +1,19 @@
+# 打包产物
+*.exe
+OleDown.exe
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 打包中间产物
+build/
+dist/
+source/release/
+source/build/
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
